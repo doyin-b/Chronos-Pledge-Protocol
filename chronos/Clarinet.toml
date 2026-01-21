@@ -1,0 +1,11 @@
+[project]
+name = "chronos"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.pledge]
+path = "contracts/pledge.clar"
+depends_on = []
